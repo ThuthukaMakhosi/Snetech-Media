@@ -93,6 +93,10 @@ a:focus{
 .col_blue{
    color: var(--blue)!important;
  }
+
+ .bg_col_blue {
+    background-color:var(--blue);
+}
 .col_blue_light{
    color: var(--blue_light)!important;
  }
