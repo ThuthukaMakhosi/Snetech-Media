@@ -897,3 +897,20 @@ padding: 25px 10px;
 
  }
 
+/* Fix responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Homepage hero */
+#center.center_home .carousel-item {
+    width: 100%;
+}
+
+#center.center_home .carousel-item img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    display: block;
+}
