@@ -88,7 +88,26 @@ a:focus{
 	background:var(--blue)!important;
 }
 
+.fleet-image {
+    width: 310px;
+    height: 450px;
+    object-fit: cover;
+      object-position: center top;
+}
 
+
+.index-image {
+    width: 1900;
+    height: 995;
+    object-fit: cover;
+      object-position: center top;
+}
+
+.fleet-images {
+    width: 310px;
+    height: 310px;
+    object-fit: cover;
+}
 
 .col_blue{
    color: var(--blue)!important;
