@@ -104,9 +104,13 @@ a:focus{
 }
 
 .fleet-images {
-    width: 310px;
-    height: 310px;
-    object-fit: cover;
+    width: 310px !important;
+    height: 310px !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
 }
 
 .col_blue{
@@ -913,4 +917,13 @@ img {
     height: 100% !important;
     object-fit: cover !important;
     display: block;
+}
+
+.serv_h2_left img {
+    width: 100% !important;
+    height: 350px !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    display: block !important;
+    margin: 0 !important;
 }
