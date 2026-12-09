@@ -115,7 +115,48 @@ a:focus{
 
 .col_blue{
    color: var(--blue)!important;
+  
  }
+
+.col_podcast {
+    color: #009688 !important;
+}
+
+.col_green {
+    color: #11f709 !important;
+}
+
+.col_orange {
+    color: #f77c09 !important;
+}
+
+.col_magenta {
+    color: #D81B60 !important;
+}
+
+.col_cyan {
+    color: #00ACC1 !important;
+}
+
+.col_yellow {
+    color: #FFC107 !important;
+}
+
+ .col_blue2{
+   color: var(--bs-white)!important;
+ }
+
+ .col_blueyt{
+   color: var(--bs-red)!important;
+ }
+
+ .col_bluegray{
+   color: var(--bs-gray)!important;
+ }
+
+ .col_bluepurple {
+    color: #7B2CBF !important;
+}
 
  .bg_col_blue {
     background-color:var(--blue);
